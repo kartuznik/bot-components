@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bot-components"
+version = "0.1.0"
+description = "Reusable aiogram 3 components: concierge intent layer and anchors (bookmarks + templates)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "kartuznik" }]
+keywords = ["telegram", "aiogram", "bot", "components"]
+dependencies = []
+
+[project.optional-dependencies]
+aiogram = ["aiogram>=3.7.0"]
+dev = ["pytest>=8.0", "aiogram>=3.7.0"]
+
+[project.urls]
+Homepage = "https://github.com/kartuznik/bot-components"
+Repository = "https://github.com/kartuznik/bot-components"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bot_components*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
